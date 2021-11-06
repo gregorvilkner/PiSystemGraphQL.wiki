@@ -15,7 +15,7 @@ Con:
 
 To make this work with a local "listening" client, that can resolve requests from a messaging system in Azure
 
-## Step 1: Extract Schema into Stand-Alone .NET Standard Class Library
+## Step 1: Extract Schema into Stand-Alone .NET Standard Class Library (done)
 
 This means we can expose the schema on the web, and resolve it locally.
 
