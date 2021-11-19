@@ -35,7 +35,7 @@ This is done outside the context of this project.
 
 The marconi infrastructure is in place and can be consumed at:
 
-https://https://thinkiqpisystemrelay.azurewebsites.net/ (that's the graphql server)
+https://thinkiqpisystemrelay.azurewebsites.net/ (that's the graphql server)
 
 https://thinkiqmarconirelay.azurewebsites.net/ (that's the secured web api that manages queues)
 
