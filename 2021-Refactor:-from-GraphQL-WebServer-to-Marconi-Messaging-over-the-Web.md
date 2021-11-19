@@ -27,6 +27,6 @@ Also, migrating from GraphQL v2 to v4 has a number of breaking changes.
 
 ## Step 3: Test Resolver (done)
 
-## Step 4: Build Web App and Web API to Manage Service Bus and Queue Management
+## Step 4: Build Web App and Web API to Manage Service Bus and Queue Management (done)
 
-## Step 5: Build Client App to Use Resolver and Answer Requests from Service Bus
+## Step 5: Build Client App to Use Resolver and Answer Requests from Service Bus (done)
