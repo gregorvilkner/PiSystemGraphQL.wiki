@@ -27,6 +27,18 @@ Also, migrating from GraphQL v2 to v4 has a number of breaking changes.
 
 ## Step 3: Test Resolver (done)
 
+The resolver test is a simple console app that lets us test queries. Works well.
+
 ## Step 4: Build Web App and Web API to Manage Service Bus and Queue Management (done)
 
+This is done outside the context of this project.
+
+The marconi infrastructure is in place and can be consumed at:
+
+https://https://thinkiqpisystemrelay.azurewebsites.net/ (that's the graphql server)
+
+https://thinkiqmarconirelay.azurewebsites.net/ (that's the secured web api that manages queues)
+
 ## Step 5: Build Client App to Use Resolver and Answer Requests from Service Bus (done)
+
+We use a simple wpf app to do this. The solution contains a reference project from the azure team.
